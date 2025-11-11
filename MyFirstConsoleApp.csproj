@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>StringMoreConcepts</StartupObject>
+    <StartupObject>TypeConvertions</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -48,6 +48,7 @@
   <ItemGroup>
     <Compile Include="4.StringExamples.cs" />
     <Compile Include="5.StringMoreConcepts.cs" />
+    <Compile Include="6.TypeConvertions.cs" />
     <Compile Include="Datatypes.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
