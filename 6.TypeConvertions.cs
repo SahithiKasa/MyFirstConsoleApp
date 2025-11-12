@@ -135,6 +135,32 @@ class TypeConvertions
         Console.WriteLine(numeric);
 
 
+        string amount1 =" 45.98 ";
+        double d = Convert.ToDouble(amount1);
+        Console.WriteLine(d);
+
+
+        //boxing in c#/-changing value type in to an object type//
+        int value = 10;
+        object obj =value;
+        Console.WriteLine(obj);
+
+        //unboxing-it is the reverse process of boxing ,extracting the value type from an object.
+        //it converts an object back into its originalvalue type//
+
+        object obj3 = 200;
+        int num2 = (int)obj3;
+        Console.WriteLine(num2);
+
+
+
+
+
+
+
+
+
+
 
 
 
