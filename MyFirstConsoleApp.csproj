@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>ConsoleReadLineDemo</StartupObject>
+    <StartupObject>LoopingMechanism</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,11 +46,14 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="10.ConditionalStatements.cs" />
+    <Compile Include="11.LoopingMechanism.cs" />
     <Compile Include="4.StringExamples.cs" />
     <Compile Include="5.StringMoreConcepts.cs" />
     <Compile Include="6.TypeConvertions.cs" />
     <Compile Include="7.Arrays.cs" />
     <Compile Include="8.ConsoleReadLineDemo.cs" />
+    <Compile Include="9.Operators.cs" />
     <Compile Include="Datatypes.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
