@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>LoopingMechanism</StartupObject>
+    <StartupObject>Methods_Withparameters</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -48,6 +48,8 @@
   <ItemGroup>
     <Compile Include="10.ConditionalStatements.cs" />
     <Compile Include="11.LoopingMechanism.cs" />
+    <Compile Include="12.Methods_Basics.cs" />
+    <Compile Include="14.Methods_WithParameters.cs" />
     <Compile Include="4.StringExamples.cs" />
     <Compile Include="5.StringMoreConcepts.cs" />
     <Compile Include="6.TypeConvertions.cs" />
@@ -55,6 +57,7 @@
     <Compile Include="8.ConsoleReadLineDemo.cs" />
     <Compile Include="9.Operators.cs" />
     <Compile Include="Datatypes.cs" />
+    <Compile Include="Method_ReturnTypes.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="VarAndDynamic.cs" />

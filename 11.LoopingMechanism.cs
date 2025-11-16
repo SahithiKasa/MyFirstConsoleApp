@@ -54,7 +54,7 @@ class LoopingMechanism
                 //Console.WriteLine(student);
 
                 //Q) print only student whose name length is 3
-                if (student.Length == 3)
+                if (student.Length == 4)
                 {
                     Console.WriteLine(student);
                 }
@@ -62,8 +62,26 @@ class LoopingMechanism
 
             }
 
+            //break//
+            for (int i = 1; i <= 10; i++)
+        {
+            if (i == 6)
+                break;   //stop when i=6;//
+            Console.WriteLine(i);
+        }
 
 
+
+
+            //continue//
+            for(int i = 1; i <= 6; i++)
+        {
+            if (i == 3)
+                continue;
+            //skip when i=3;//
+            Console.WriteLine(i);
+     
+        }
 
         }
     }

@@ -55,8 +55,8 @@ class TypeConvertions
 
         //implict type 
         // let your compiler understand what it the type you have assinged value.
-        var age1 = 25;  //complier is understanding
-        var name1 = "csharp"; //complier understand the string
+        //var age2 = 25;  //complier is understanding
+        //var name2 = "csharp"; //complier understand the string
 
 
 
